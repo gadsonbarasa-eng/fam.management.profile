@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>fam.management.profile</title>
+  <style>
+    :root{ --bg:#f6f8fa; --card:#fff; --muted:#6a737d; --accent:#0366d6 }
+    html,body{height:100%}
+    body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;margin:0;background:var(--bg);color:#222}
+    .wrap{max-width:900px;margin:48px auto;padding:24px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;background:linear-gradient(135deg,#0366d6,#2ea44f);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{color:var(--muted);margin:6px 0 18px}
+    .card{background:var(--card);border:1px solid #e1e4e8;padding:18px;border-radius:12px;box-shadow:0 1px 2px rgba(27,31,35,0.04)}
+    footer{margin-top:18px;color:var(--muted);font-size:0.9rem}
+    a{color:var(--accent)}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+    @media(max-width:640px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">FM</div>
+      <div>
+        <h1>fam.management.profile</h1>
+        <p class="lead">A simple project homepage generated for this repository. Replace this content with your own.</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>About</h2>
+      <p>This repository can host a static website using GitHub Pages. This file lives at <code>docs/index.html</code> so the repository can be served from the <code>/docs</code> folder on the default branch.</p>
+
+      <div class="grid">
+        <div>
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="https://github.com/gadsonbarasa-eng/fam.management.profile">Repository on GitHub</a></li>
+            <li><a href="README.md">README</a> (if present)</li>
+            <li><a href="https://gadsonbarasa-eng.github.io/fam.management.profile/">Expected Pages URL</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Next steps</h3>
+          <ol>
+            <li>Go to the repository Settings → Pages and set the Source to the default branch and /docs folder.</li>
+            <li>Wait a minute for GitHub to publish the site. The URL will be shown in the Pages settings.</li>
+            <li>Customize this index.html or replace it with a generated site (React/Vue/Hugo build output).</li>
+          </ol>
+        </div>
+      </div>
+
+      <p style="margin-top:12px;color:var(--muted)">If you prefer the site at the repository root instead of /docs, move this file to <code>index.html</code> at the project root and push.</p>
+    </section>
+
+    <footer>
+      Created automatically by GitHub Copilot assistant on your request. If you want a different layout, custom domain, or a build/deploy workflow, tell me which framework you use and I will add it.
+    </footer>
+  </div>
+</body>
+</html>
